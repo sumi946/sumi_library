@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: sumi-shapearea
+Version: 0.1.0
+Summary: A small Python library for computing basic geometric areas
+Author: Sumi Neupane
+Project-URL: Homepage, https://github.com/sumi946
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+
+# student-shapearea
+A small Python library for computing basic geometric areas.
+
+## Usage
+    from shapearea import rectangle_area, circle_area
+    print(rectangle_area(5, 4), round(circle_area(3), 2))

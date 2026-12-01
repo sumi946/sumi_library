@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sumi-shapearea"
+version = "0.1.0"
+description = "A small Python library for computing basic geometric areas"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Sumi Neupane" }]
+
+[project.urls]
+Homepage = "https://github.com/sumi946"
+[tool.setuptools.packages.find]
+where = ["src"]
